@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Event Website</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- logo -->
+    <header>
+        <a href="/">
+            <h1>Welcome to MoringaCon 2026</h1>
+        <p id = "header-p">It's the ultimate technology and programming conference</p>
+
+        </a>
+   
+    </header>
+    <!-- navigation bar -->
+
+    <nav>
+        <a href="#about">
+            About
+        </a>
+        <a href="#schedule">
+            Schedule
+        </a>
+        <a href="#speakers">
+            Speakers
+        </a>
+        <a href="#contacts">
+            Contacts
+        </a>
+    </nav>
+    <!-- about section -->
+     <section id="about">
+        <h2>About the event</h2>
+        <p>
+            MoringaCon 2026 brings together leading minds in programming,tech and innovation. Join us for a day of insightful talks,hands-on workshops and an opportunity to network with fellow geeks and professionals from all around the world
+        </p>
+     </section>
+     <!-- schedule section -->
+      <section id="schedule">
+        <h2>Event Schedule</h2>
+        <!-- schedule table -->
+         <table>
+            <!-- table head -->
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Session</th>
+                    <th>Contest</th>
+                </tr>
+            </thead>
+            <!-- table body -->
+             <tbody>
+                <!-- table row 1 -->
+                 <tr>
+                    <td>9:00 AM</td>
+                    <td>Opening Keynote</td>
+                    <td>Moringa Coding Platform</td>
+                 </tr>
+                 <!-- tablerow 2 -->
+                  <tr>
+                    <td>10:00 AM</td>
+                    <td>Understanding AI and Machine Learning</td>
+                    <td>Mr. Joseph</td>
+                  </tr>
+                  <!-- table row 3 -->
+                   <tr>
+                    <td>1:00 PM</td>
+                    <td>Lunch Break</td>
+                    <td>-</td>
+                   </tr>
+                   <!-- table row 4 -->
+                    <tr>
+                        <td>2:00 PM</td>
+                        <td> Exploring the future of cloud computing</td>
+                        <td>Mrs.Jane</td>
+                    </tr>
+             </tbody>
+         </table>
+      </section>
+      <!-- speaker's section -->
+       <section id="speakers">
+        <h2> Meet the Speakers</h2>
+        <ul>
+            <li>
+                <strong>
+                    Dr.Mike:
+                </strong>
+            AI expert and researcher
+            </li>
+            <li>
+                <strong>
+                    Mr.James:
+                </strong>
+                Senior Data Scientist
+            </li>
+            <li>
+                <strong>
+                    Mrs.Jane:
+                </strong>
+                Cloud Computing Specialist
+            </li>
+            <li>
+                <strong>
+                    Mrs.Sophie:
+                </strong>
+                Full Stack Developer
+            </li>
+            </ul>
+       </section>
+      <!-- contact section -->
+       <section id="contacts">
+        <h2>Contact Us</h2>
+        <!-- contact form -->
+         <form>
+            <!-- full name input -->
+            <label for="full name">Name:</label><br>
+            <input type="text" id="full-name" name="full-name"/><br><br>
+            <!-- email inpit -->
+             <label for="email">Email:</label><br>
+             <input type="email" id="email" name="email"/><br><br>
+             <!-- message input -->
+              <label for="message">Message:</label><br>
+              <textarea name="message" id="message" rows="4"></textarea><br><br>
+              <button type="submit" id= "submit-button">send</button>
+         </form>
+       </section>
+       <script src ="code.js" defer></script>
+</body>
+</html>
